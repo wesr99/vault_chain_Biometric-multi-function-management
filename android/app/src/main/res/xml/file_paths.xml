@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 仅共享应用缓存目录（离线升级时复制的 APK） -->
+    <cache-path name="cache" path="." />
+</paths>
